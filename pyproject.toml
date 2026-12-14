@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sirene-delta"
+version = "0.1.0"
+description = "Compare deux éditions du stock des établissements Sirene, commune par commune."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/reflay-stack/sirene-delta"
+Issues = "https://github.com/reflay-stack/sirene-delta/issues"
+
+[project.scripts]
+sirene-delta = "sirene_delta.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
